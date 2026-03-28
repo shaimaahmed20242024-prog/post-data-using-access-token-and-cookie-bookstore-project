@@ -1,0 +1,21 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* font-family: "Open Sans"; */
+}
+@font-face {
+    font-family: "open Sans";
+    src: url("../src/assets/fonts/OpenSans_Condensed-Bold.ttf");
+    font-weight:700;
+}
+@font-face {
+    font-family: "open Sans";
+    src: url("../src/assets/fonts/OpenSans_Condensed-Regular.ttf");
+    font-weight:400;
+}
+@font-face {
+    font-family: "open Sans";
+    src: url("../src/assets/fonts/OpenSans_Condensed-SemiBold.ttf");
+    font-weight:600;
+}

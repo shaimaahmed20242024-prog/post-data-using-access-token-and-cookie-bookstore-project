@@ -1,0 +1,81 @@
+@font-face {
+    font-family: "OpenSans_Condensed-semiBold";
+    src: url("../../assets/fonts/OpenSans_Condensed-SemiBold.ttf");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "OpenSans_Condensed-Regular";
+    src: url("../../assets/fonts/OpenSans_Condensed-Regular.ttf");
+    font-weight: 400;
+}
+
+.LoginSection {
+    background-color: #F5F5F5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    min-height: 100vh;
+    gap: 40px;
+
+}
+
+.LoginSection form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 40px;
+    width: 800px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+}
+
+.LoginSection h3 {
+    color: #D9176C;
+}
+
+.LoginSection input,
+.LoginSection button {
+    /* width: 500px; */
+    height: 50px;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px;
+    width: 100%;
+    border: 1px solid #22222233;
+}
+
+.LoginSection button {
+    background-color: #D9176C;
+    color: #FFFFFF;
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    /* margin-bottom: 30px; */
+    width: 300px;
+    margin: 20px auto;
+}
+
+.LoginSection label {
+    color: #22222280;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.firstNameLastName {
+    display: flex;
+    gap: 30px;
+}
+
+.firstName,
+.lastName {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+
+}

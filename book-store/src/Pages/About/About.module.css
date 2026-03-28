@@ -1,0 +1,15 @@
+.HeroSection {
+    background-image: url("/heroimage.png");
+    background-size: cover;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    width: 100%;
+    /* height: 100vh; */
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.HeroSection p,h1
+{color: #ffffff;}

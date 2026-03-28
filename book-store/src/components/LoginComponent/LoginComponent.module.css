@@ -1,0 +1,109 @@
+@font-face {
+    font-family: "OpenSans_Condensed-semiBold";
+    src: url("../../assets/fonts/OpenSans_Condensed-SemiBold.ttf");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "OpenSans_Condensed-Regular";
+    src: url("../../assets/fonts/OpenSans_Condensed-Regular.ttf");
+    font-weight: 400;
+}
+.LoginSection {
+    background-color: #F5F5F5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    min-height: 100vh;
+}
+
+.LoginSection form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 40px;
+}
+
+.LoginSection h3 {
+    color: #D9176C;
+}
+
+.LoginSection button {
+    background-color: #D9176C;
+    color: #FFFFFF;
+    margin-top: 30px;
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+    /* margin-bottom: 30px; */
+}
+
+.LoginSection input,
+.LoginSection button {
+    width: 500px;
+    height: 50px;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px;
+}
+
+.LoginSection label {
+    color: #222222;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+
+.remeberMeForgotPassword {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.RemberMe {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.RemberMe label {
+    font-weight: 400;
+    font-size: 14px;
+    color: #222222;
+}
+
+.RemberMe input {
+    width: 20px;
+    height: 20px;
+}
+
+.forgotPassword p {
+    color: #D9176C;
+    size: 16px;
+    font-weight: 400;
+}
+
+.newAccount {
+    display: flex;
+    gap: 5px;
+}
+
+.newAccount a {
+    text-decoration: none;
+    color: #D9176C;
+}
+.formButtons {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.formButtons button
+{
+    background-color: #FFFFFF;
+    color: #222222;
+}
